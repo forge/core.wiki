@@ -35,6 +35,8 @@ This table outlines the JPA annotations that are supported (or not supported).
 |@ManyToMany| | 
 |@MappedSuperclass| | 
 |@Inheritance| | 
+|@AssociationOverride| | 
+|@AssociationOverrides| | 
 |@JoinColumn| | 
 |@JoinColumns| | 
 |@PrimaryKeyJoinColumn| | 
