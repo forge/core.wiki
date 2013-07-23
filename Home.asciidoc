@@ -1,4 +1,4 @@
 Welcome to the core wiki!
 
-* link:Building-Forge-2.0.asciidoc[Building Forge 2.0]
-* link:Scaffolding-Design-Notes[Scaffolding Design Notes]
+* link:wiki/Building-Forge-2.0.asciidoc[Building Forge 2.0]
+* link:wiki/Scaffolding-Design-Notes[Scaffolding Design Notes]
