@@ -28,6 +28,7 @@ This table outlines the JPA annotations that are supported (or not supported).
 |@Temporal| |
 |@Transient| | 
 |@Version| | 
+|@Lob| | 
 |*Associations*| | 
 |@OneToOne| | 
 |@OneToMany| | 
@@ -35,6 +36,8 @@ This table outlines the JPA annotations that are supported (or not supported).
 |@ManyToMany| | 
 |@MappedSuperclass| | 
 |@Inheritance| | 
+|@DiscriminatorColumn| | 
+|@DiscriminatorValue| | 
 |@AssociationOverride| | 
 |@AssociationOverrides| | 
 |@JoinColumn| | 
