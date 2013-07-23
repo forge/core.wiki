@@ -8,4 +8,35 @@ MetaWidget does not have any way to inspect and assign attributes at the entity 
 +
 Injection of dependencies into InspectionResultProcessors etc. would be desirable. This would allow the Forge 1.x Shell and ShellPrompts to be injected into such classes so that user-inputs can guide the generation of the scaffolds. At the moment, the complete Metawidget pipeline is not used due to this reason.
 
-== Scaffolding Scenario Matrix
+== JPA support matrix for scaffolding
+
+This table outlines the JPA annotations that are supported (or not supported).
+
+[cols="3*",options="header"]
+|=======
+|JPA Annotation|Faces scaffolding|HTML5 scaffolding
+|*Primary Keys*| |
+|@Id| | 
+|@GeneratedValue| | 
+|@EmbeddedId| | 
+|@IdClass| | 
+|*Columns*| | 
+|@Basic| | 
+|@Embeddable| | 
+|@Embedded| | 
+|@Column| | 
+|@Temporal| |
+|@Transient| | 
+|@Version| | 
+|*Associations*| | 
+|@OneToOne| | 
+|@OneToMany| | 
+|@ManyToOne| | 
+|@ManyToMany| | 
+|@MappedSuperclass| | 
+|@Inheritance| | 
+|@JoinColumn| | 
+|@JoinColumns| | 
+|@PrimaryKeyJoinColumn| | 
+|@PrimaryKeyJoinColumns| | 
+|=======
