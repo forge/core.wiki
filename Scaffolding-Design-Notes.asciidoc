@@ -15,7 +15,7 @@ This table outlines the JPA annotations that are supported (or not supported).
 [cols="3*",options="header"]
 |=======
 |JPA Annotation|Faces scaffolding|HTML5 scaffolding
-|*Primary Keys*| |
+|*Identity*| |
 |@Id| | 
 |@GeneratedValue| | 
 |@EmbeddedId| | 
