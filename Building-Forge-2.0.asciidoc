@@ -1,0 +1,53 @@
+If you're looking for a development guide for Forge 2.0, first read https://github.com/forge/core/blob/2.0/README.md[this document].
+
+= Build instructions
+
+Building Forge 2.0 completely from sources would require you to build Furnace, Furnace-CDI and then the Forge 2.0 codebase.
+
+== Prerequisites
+
+* Java 6+
+* Maven 3.0.4+
+
+== Building Furnace
+
+Clone the repo (or your fork):
+----
+git clone git@github.com:forge/furnace.git
+----
+
+Build:
+----
+mvn clean install
+----
+
+== Building Furnace-CDI
+
+Clone the repo (or your fork):
+----
+git clone git@github.com:forge/furnace-cdi.git
+----
+
+Build:
+----
+cd furnace-cdi/
+mvn clean install
+----
+
+== Building Forge 2.0
+
+Clone the repo (or your fork):
+----
+git clone git@github.com:forge/core.git
+----
+
+Switch to the 2.0 branch:
+----
+cd core/
+git checkout 2.0 origin/2.0
+----
+
+Build:
+----
+mvn clean install
+----
