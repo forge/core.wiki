@@ -59,7 +59,7 @@ Clone the repo (or your fork):
 git clone git@github.com:forge/jbosstools-forge.git
 ----
 
-Include the required repositories in your settings.xml file, or copy the `settings.xml` from below and save it somewhere to use in the Maven build:
+Include the https://github.com/jbosstools/jbosstools-devdoc/blob/master/building/how_to_build_jbosstools_4.adoc[required repositories in your settings.xml file], or copy the `settings.xml` from below and save it somewhere to use in the Maven build:
 
 [source,xml]
 ----
