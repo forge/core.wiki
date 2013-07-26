@@ -109,3 +109,8 @@ mvn --settings ~/.m2/jbosstools.xml clean verify
 The Forge 2.0 artifacts from your local .m2 repository would be included in the JBoss Tools plugins for Forge. You can install them in an Eclipse Kepler installation, by adding `$JBOSSTOOLS_FORGE_DIR/site/target/forge.site-1.2.0-SNAPSHOT.zip` as an update site.
 
 Note, you may need to run `git clean -fdx` to clean the target directories of older snapshot artifacts.
+
+To use the Maven artifacts from the JBoss Nexus repository instead of your local .m2 repository, run:
+----
+mvn -U --settings ~/.m2/jbosstools.xml clean verify
+----
