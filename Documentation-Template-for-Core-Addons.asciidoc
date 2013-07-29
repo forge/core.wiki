@@ -1,4 +1,4 @@
-(View as Raw to see template code.)
+(Edit page to see template code.)
 
 
 
