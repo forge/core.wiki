@@ -19,6 +19,7 @@ COMPLETED:
 ==========
 
  * addon-manager
+ * container-cdi
  * convert
  * facets
  * resources
