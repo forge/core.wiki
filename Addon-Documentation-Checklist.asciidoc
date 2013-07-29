@@ -1,18 +1,20 @@
-==To do:
-            <module>addons</module>
-            <module>shell</module>
-            <module>dependencies</module>
-            <module>environment</module>
-            <module>javaee</module>
-            <module>maven</module>
-            <module>projects</module>
-            <module>parser-java</module>
-            <module>configuration</module>
-            <module>scaffold</module>
+==To do:==
 
-==Completed:
-            <module>addon-manager</module>
-            <module>convert</module>
-            <module>facets</module>
-            <module>resources</module>
-            <module>ui</module>
+ * addons
+ * shell
+ * dependencies
+ * environment
+ * javaee
+ * maven
+ * projects
+ * parser-java
+ * configuration
+ * scaffold
+
+==Completed:==
+
+ * addon-manager
+ * convert
+ * facets
+ * resources
+ * ui
