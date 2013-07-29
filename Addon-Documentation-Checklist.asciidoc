@@ -1,4 +1,5 @@
-==To do:==
+TODO:
+====
 
  * addons
  * shell
@@ -11,7 +12,8 @@
  * configuration
  * scaffold
 
-==Completed:==
+COMPLETED:
+====
 
  * addon-manager
  * convert
