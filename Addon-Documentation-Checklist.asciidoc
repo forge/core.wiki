@@ -17,7 +17,7 @@ TODO:
 
 NEEDS IMPROVEMENT:
 ==================
- * ui
+  None
 
 COMPLETED:
 ==========
@@ -27,3 +27,4 @@ COMPLETED:
  * convert
  * facets
  * resources
+ * ui
