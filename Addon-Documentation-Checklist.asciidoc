@@ -21,7 +21,7 @@ NEEDS IMPROVEMENT:
 
 COMPLETED:
 ==========
-
+ * core
  * addon-manager
  * container-cdi
  * convert
