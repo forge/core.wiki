@@ -1,4 +1,4 @@
-Put here the stacks addon thoughts
+https://issues.jboss.org/browse/FORGE-957
 
 Desired Features:
 
