@@ -1,0 +1,17 @@
+= Dependencies API
+
+Modified APIs
+
+* _org.jboss.forge.project.dependencies.Dependency_ -> _org.jboss.forge.addon.dependencies.Dependency_
+* _org.jboss.forge.project.dependencies.DependencyBuilder_ -> _org.jboss.forge.addon.dependencies.builder.DependencyBuilder_
+
+Removed APIs
+
+* _org.jboss.forge.project.dependencies.ScopeType_ . Use Strings instead.
+
+= Java EE API
+
+Modified APIs
+
+* _org.jboss.forge.spec.javaee.descriptor.ValidationDescriptor_ -> _org.jboss.forge.addon.javaee.descriptor.ValidationDescriptor_
+* _org.jboss.forge.spec.javaee.validation.provider.ValidationProvider_ -> _org.jboss.forge.addon.javaee.validation.provider.ValidationProvider_
