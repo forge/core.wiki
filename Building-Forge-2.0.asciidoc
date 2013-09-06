@@ -59,6 +59,18 @@ Clone the repo (or your fork):
 git clone git@github.com:forge/jbosstools-forge.git
 ----
 
+Import the following projects from the plugins/ module:
+
+----
+org.jboss.tools.aesh.core
+org.jboss.tools.aesh.runtime
+org.jboss.tools.aesh.ui
+org.jboss.tools.forge.core.ext
+org.jboss.tools.forge.ui.ext
+org.jboss.tools.forge.ui.notifications
+org.jboss.tools.forge2.runtime
+----
+
 Include the https://github.com/jbosstools/jbosstools-devdoc/blob/master/building/how_to_build_jbosstools_4.adoc[required repositories in your settings.xml file], or copy the `settings.xml` from below and save it somewhere to use in the Maven build:
 
 [source,xml]
@@ -104,6 +116,11 @@ Include the https://github.com/jbosstools/jbosstools-devdoc/blob/master/building
 Build:
 ----
 mvn --settings ~/.m2/jbosstools.xml clean verify
+----
+
+Run:
+----
+Right click the org.jboss.tools.forge.ui.ext project, choose Run As -> Run Configurations.. and set the VM arguments to: -Xmx1024m -XX:MaxPermSize=256m
 ----
 
 The Forge 2.0 artifacts from your local .m2 repository would be included in the JBoss Tools plugins for Forge. You can install them in an Eclipse Kepler installation, by adding `$JBOSSTOOLS_FORGE_DIR/site/target/forge.site-1.2.0-SNAPSHOT.zip` as an update site.
