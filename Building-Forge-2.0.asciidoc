@@ -113,14 +113,10 @@ Include the https://github.com/jbosstools/jbosstools-devdoc/blob/master/building
 </settings>
 ----
 
-Build:
+=== Build:
+
 ----
 mvn --settings ~/.m2/jbosstools.xml clean verify
-----
-
-Run:
-----
-Right click the org.jboss.tools.forge.ui.ext project, choose Run As -> Run Configurations.. and set the VM arguments to: -Xmx1024m -XX:MaxPermSize=256m
 ----
 
 The Forge 2.0 artifacts from your local .m2 repository would be included in the JBoss Tools plugins for Forge. You can install them in an Eclipse Kepler installation, by adding `$JBOSSTOOLS_FORGE_DIR/site/target/forge.site-1.2.0-SNAPSHOT.zip` as an update site.
@@ -131,3 +127,9 @@ To use the Maven artifacts from the JBoss Nexus repository instead of your local
 ----
 mvn -U --settings ~/.m2/jbosstools.xml clean verify
 ----
+
+=== Run:
+
+This section applies when you do not wish to build and install the Eclipse plugin in an installation, but just work on the Forge 2 sources and run it as an Eclipse application. This useful when you're working on the Forge 2 sources instead of your own addons.
+
+Right click the org.jboss.tools.forge.ui.ext project, choose Run As -> Run Configurations.. and set the VM arguments to: -Xmx1024m -XX:MaxPermSize=256m
