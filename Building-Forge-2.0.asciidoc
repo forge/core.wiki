@@ -71,7 +71,7 @@ org.jboss.tools.forge.ui.notifications
 org.jboss.tools.forge2.runtime
 ----
 
-Include the https://github.com/jbosstools/jbosstools-devdoc/blob/master/building/how_to_build_jbosstools_4.adoc[required repositories in your settings.xml file], or copy the `settings.xml` from below and save it somewhere to use in the Maven build:
+Include the https://github.com/jbosstools/jbosstools-devdoc/blob/master/building/how_to_build_jbosstools_4.adoc[required repositories in your settings.xml file], or copy the `settings.xml` from below and save it somewhere to use in the Maven build. This is also described in https://community.jboss.org/wiki/MavenGettingStarted-Developers:
 
 [source,xml]
 ----
@@ -101,7 +101,7 @@ Include the https://github.com/jbosstools/jbosstools-devdoc/blob/master/building
 			</pluginRepository>
 			<pluginRepository>
 				<id>jboss-snapshots-repository</id>
-				<name>JBoss Snapshots Repository</name>
+		https://community.jboss.org/wiki/MavenGettingStarted-Developers		<name>JBoss Snapshots Repository</name>
 				<url>https://repository.jboss.org/nexus/content/repositories/snapshots/</url>
 			</pluginRepository>
 		</pluginRepositories>
