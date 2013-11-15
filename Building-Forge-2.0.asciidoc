@@ -59,7 +59,7 @@ Clone the repo (or your fork):
 git clone git@github.com:forge/jbosstools-forge.git
 ----
 
-Import the following projects from the plugins/ module:
+Import the following projects from the plugins/ module into your Eclipse workspace:
 
 ----
 org.jboss.tools.aesh.core
