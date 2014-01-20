@@ -59,7 +59,7 @@ mvn clean install
 
 Clone the repo (or your fork):
 ----
-git clone git@github.com:forge/jbosstools-forge.git
+git clone git@github.com:jbosstools/jbosstools-forge.git
 ----
 
 Import the following projects from the plugins/ module into your Eclipse workspace:
