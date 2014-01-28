@@ -69,6 +69,7 @@ org.jboss.tools.aesh.core
 org.jboss.tools.aesh.runtime
 org.jboss.tools.aesh.ui
 org.jboss.tools.forge.core.ext
+org.jboss.tools.forge.ui
 org.jboss.tools.forge.ui.ext
 org.jboss.tools.forge.ui.notifications
 org.jboss.tools.forge2.runtime
