@@ -6,7 +6,7 @@ Building Forge 2.0 completely from sources would require you to build Furnace, F
 
 == Prerequisites
 
-* Java 6+
+* Java 7+
 * Maven 3.1.0+
 
 == Building Furnace
