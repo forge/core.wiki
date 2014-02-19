@@ -15,7 +15,7 @@ Clone the repo (or your fork):
 ----
 git clone git@github.com:forge/furnace.git
 ----
-Use `https://github.com/forge/furnace.git` instead, if you do not have access, or clone the repo and use the fork's URL.
+Use `https://github.com/forge/furnace.git` instead, if you do not have SSH access.
 
 Build:
 ----
@@ -62,12 +62,20 @@ Import the following projects from the plugins/ module into your Eclipse workspa
 org.jboss.tools.aesh.core
 org.jboss.tools.aesh.runtime
 org.jboss.tools.aesh.ui
+org.jboss.tools.forge.core
 org.jboss.tools.forge.core.ext
+org.jboss.tools.forge.m2e
+org.jboss.tools.forge.runtime
+org.jboss.tools.forge.runtime.ext
 org.jboss.tools.forge.ui
 org.jboss.tools.forge.ui.ext
 org.jboss.tools.forge.ui.notifications
 org.jboss.tools.forge2.runtime
 ----
+
+Right-click the org.jboss.tools.forge.ui.ext project, and choose Run As -> Eclipse Application. 
+
+IMPORTANT: If you are unable to run the project as an Eclipse application, the reason is that you don't have the Tycho M2 Provider installed. If that's the case, install it via this update site: http://repository.tesla.io:8081/nexus/content/sites/m2e.extras/m2eclipse-tycho/0.7.0/N/0.7.0.201309291400/
 
 Include the https://github.com/jbosstools/jbosstools-devdoc/blob/master/building/how_to_build_jbosstools_4.adoc[required repositories in your settings.xml file], or copy the `settings.xml` from below and save it somewhere to use in the Maven build. This is also described in https://community.jboss.org/wiki/MavenGettingStarted-Developers:
 
