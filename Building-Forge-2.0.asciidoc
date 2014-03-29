@@ -1,4 +1,4 @@
-If you're looking for a development guide for Forge 2.0, first read https://github.com/forge/core/blob/2.0/README.md[this document].
+If you're looking for a development guide for Forge 2.0, first read https://github.com/forge/core/blob/master/README.asciidoc[this document].
 
 = Build instructions
 
@@ -10,6 +10,8 @@ Building Forge 2.0 completely from sources would require you to build Furnace, F
 * Maven 3.1.0+
 
 == Building Furnace
+
+Furnace is the core runtime providing the modular classloading environment.
 
 Clone the repo (or your fork):
 ----
@@ -23,6 +25,8 @@ mvn clean install
 ----
 
 == Building Furnace-CDI
+
+Furnace-CDI supports @Inject-based dependency injection of services into Furnace addons through CDI.
 
 Clone the repo:
 ----
@@ -49,33 +53,24 @@ Build:
 mvn clean install
 ----
 
+The Forge 2 distribution will be present in the `dist/target` directory. Unzip and extract to get started:
+
+----
+unzip dist/target/forge-distribution-<release_version>.zip -d ~
+export FORGE_HOME=~/forge-distribution-<release_version>
+export PATH=$FORGE_HOME/bin:$PATH
+forge
+----
+
+
 == Building the JBoss Tools plugins for Forge 2
+
+JBoss Tools for Forge 2 will allow you to run Forge inside Eclipse. Build this only when you need to run Forge in Eclipse. The Forge-Core distribution is sufficient for the CLI mode.
 
 Clone the repo (or your fork):
 ----
 git clone git@github.com:jbosstools/jbosstools-forge.git
 ----
-
-Import the following projects from the plugins/ module into your Eclipse workspace:
-
-----
-org.jboss.tools.aesh.core
-org.jboss.tools.aesh.runtime
-org.jboss.tools.aesh.ui
-org.jboss.tools.forge.core
-org.jboss.tools.forge.core.ext
-org.jboss.tools.forge.m2e
-org.jboss.tools.forge.runtime
-org.jboss.tools.forge.runtime.ext
-org.jboss.tools.forge.ui
-org.jboss.tools.forge.ui.ext
-org.jboss.tools.forge.ui.notifications
-org.jboss.tools.forge2.runtime
-----
-
-Right-click the org.jboss.tools.forge.ui.ext project, and choose Run As -> Eclipse Application. 
-
-IMPORTANT: If you are unable to run the project as an Eclipse application, the reason is that you don't have the Tycho M2 Provider installed. If that's the case, install it via this update site: http://repository.tesla.io:8081/nexus/content/sites/m2e.extras/m2eclipse-tycho/0.7.0/N/0.7.0.201309291400/
 
 Include the https://github.com/jbosstools/jbosstools-devdoc/blob/master/building/how_to_build_jbosstools_4.adoc[required repositories in your settings.xml file], or copy the `settings.xml` from below and save it somewhere to use in the Maven build. This is also described in https://community.jboss.org/wiki/MavenGettingStarted-Developers:
 
@@ -137,5 +132,26 @@ mvn -U --settings ~/.m2/jbosstools.xml clean verify
 === Run:
 
 This section applies when you do not wish to build and install the Eclipse plugin in an installation, but just work on the Forge 2 sources and run it as an Eclipse application. This useful when you're working on the Forge 2 sources instead of your own addons.
+
+Import the following projects from the plugins/ module into your Eclipse workspace:
+
+----
+org.jboss.tools.aesh.core
+org.jboss.tools.aesh.runtime
+org.jboss.tools.aesh.ui
+org.jboss.tools.forge.core
+org.jboss.tools.forge.core.ext
+org.jboss.tools.forge.m2e
+org.jboss.tools.forge.runtime
+org.jboss.tools.forge.runtime.ext
+org.jboss.tools.forge.ui
+org.jboss.tools.forge.ui.ext
+org.jboss.tools.forge.ui.notifications
+org.jboss.tools.forge2.runtime
+----
+
+Right-click the org.jboss.tools.forge.ui.ext project, and choose Run As -> Eclipse Application. 
+
+IMPORTANT: If you are unable to run the project as an Eclipse application, the reason is that you don't have the Tycho M2 Provider installed. If that's the case, install it via this update site: http://repository.tesla.io:8081/nexus/content/sites/m2e.extras/m2eclipse-tycho/0.7.0/N/0.7.0.201309291400/
 
 Right click the org.jboss.tools.forge.ui.ext project, choose Run As -> Run Configurations.. and set the VM arguments to: -Xmx1024m -XX:MaxPermSize=256m
