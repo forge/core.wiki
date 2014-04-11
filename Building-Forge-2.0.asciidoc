@@ -102,7 +102,7 @@ Include the https://github.com/jbosstools/jbosstools-devdoc/blob/master/building
 			</pluginRepository>
 			<pluginRepository>
 				<id>jboss-snapshots-repository</id>
-		https://community.jboss.org/wiki/MavenGettingStarted-Developers		<name>JBoss Snapshots Repository</name>
+				<name>JBoss Snapshots Repository</name>
 				<url>https://repository.jboss.org/nexus/content/repositories/snapshots/</url>
 			</pluginRepository>
 		</pluginRepositories>
