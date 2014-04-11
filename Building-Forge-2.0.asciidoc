@@ -143,7 +143,6 @@ org.jboss.tools.forge.core
 org.jboss.tools.forge.core.ext
 org.jboss.tools.forge.m2e
 org.jboss.tools.forge.runtime
-org.jboss.tools.forge.runtime.ext
 org.jboss.tools.forge.ui
 org.jboss.tools.forge.ui.ext
 org.jboss.tools.forge.ui.notifications
