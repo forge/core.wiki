@@ -1,4 +1,5 @@
 Welcome to the core wiki!
 
-* link:wiki/Building-Forge-2.0[Building Forge 2.0]
+* link:wiki/Building-Forge-2.0[Building Forge 2]
+* link:wiki/Releasing-Forge-2[Releasing Forge 2]
 * link:wiki/Scaffolding-Design-Notes[Scaffolding Design Notes]
