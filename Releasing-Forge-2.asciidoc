@@ -1,8 +1,8 @@
 Assume that: 
 
-*REL_VERSION* = Version to be released (eg. 2.5.0.Final)
+*REL* = Version to be released (eg. 2.5.0.Final)
 
-*DEV_VERSION* = Next Version (eg. 2.5.1-SNAPSHOT)
+*DEV* = Next Version (eg. 2.5.1-SNAPSHOT)
 
 
 == Projects to be released
@@ -18,6 +18,6 @@ The order is important and should be followed:
 
 For each project, run:
 
-    mvn clean release:prepare -DdevelopmentVersion=DEV_VERSION -Dtag=REL_VERSION -DreleaseVersion=REL_VERSION -Dversion.furnace=REL_VERSION
+    mvn clean release:prepare -DdevelopmentVersion=DEV -Dtag=REL -DreleaseVersion=REL -Dversion.furnace=REL
 
     mvn release:perform -Darguments=-DskipTests
