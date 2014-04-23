@@ -1,0 +1,22 @@
+== Steps to release Forge 2
+
+Assume that: 
+
+RELEASE_VERSION = Version to be released (eg. 2.5.0.Final)
+DEVELOPMENT_VERSION = Next Version (eg. 2.5.1-SNAPSHOT)
+
+
+== Projects to be released
+
+The order is important and should be followed:
+
+    forge/furnace
+    forge/furnace-simple
+    forge/furnace-cdi
+    forge/core
+
+== Maven steps
+
+- For each project, run:
+    mvn clean release:prepare -DdevelopmentVersion=DEVELOPMENT_VERSION -Dtag=RELEASE_VERSION -DreleaseVersion=RELEASE_VERSION -Dversion.furnace=RELEASE_VERSION
+    mvn release:perform -Darguments=-DskipTests
