@@ -1,5 +1,3 @@
-== Steps to release Forge 2
-
 Assume that: 
 
 *RELEASE_VERSION* = Version to be released (eg. 2.5.0.Final)
