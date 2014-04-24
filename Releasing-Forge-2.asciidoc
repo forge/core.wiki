@@ -21,3 +21,14 @@ For each project, run:
     mvn clean release:prepare -DdevelopmentVersion=DEV -Dtag=REL -DreleaseVersion=REL -Dversion.furnace=REL
 
     mvn release:perform -Darguments=-DskipTests
+
+
+== Writing a release announcement blog post:
+
+- Create a new entry in https://github.com/forge/forge.github.com/tree/develop/news
+
+=== Listing the contributors
+
+Where LAST_TAG is the tag before the released tag: 
+
+    git log LAST_TAG..HEAD --no-merges "$@" | grep ^Author: | sed 's/ <.*//; s/^Author: //' | sort | uniq -c | sort -nr
