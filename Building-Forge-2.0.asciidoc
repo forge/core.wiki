@@ -2,7 +2,7 @@ If you're looking for a development guide for Forge 2.0, first read https://gith
 
 = Build instructions
 
-Building Forge 2.0 completely from sources would require you to build Furnace, Furnace-CDI and then the Forge 2.0 codebase.
+Building Forge 2.0 completely from sources would require you to build Furnace, Furnace-CDI, Furnace-Simple and then the Forge 2.0 codebase.
 
 == Prerequisites
 
@@ -37,6 +37,22 @@ Use `https://github.com/forge/furnace-cdi.git` instead, if you do not have acces
 Build:
 ----
 cd furnace-cdi/
+mvn clean install
+----
+
+== Building Furnace-Simple
+
+Furnace-Simple is a Furnace container that provides lifecycle and service registry support for dependent addons. 
+
+Clone the repo:
+----
+git clone git@github.com:forge/furnace-simple.git
+----
+Use `https://github.com/forge/furnace-simple.git` instead, if you do not have SSH access.
+
+Build:
+----
+cd furnace-simple/
 mvn clean install
 ----
 
