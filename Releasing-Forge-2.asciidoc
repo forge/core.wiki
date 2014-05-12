@@ -32,3 +32,5 @@ For each project, run:
 Where LAST_TAG is the tag before the released tag: 
 
     git log LAST_TAG..HEAD --no-merges "$@" | grep ^Author: | sed 's/ <.*//; s/^Author: //' | sort | uniq -c | sort -nr
+
+Also available here: https://github.com/forge/core/graphs/contributors
