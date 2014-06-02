@@ -30,6 +30,7 @@ For each project, run:
 === Listing the contributors
 
 Where LAST_TAG is the tag before the released tag: 
+
     git shortlog LAST_TAG..HEAD -n
 
 Also available here: https://github.com/forge/core/graphs/contributors
