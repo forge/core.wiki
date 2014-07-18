@@ -22,6 +22,9 @@ For each project, run:
 
     mvn release:perform -Darguments=-DskipTests
 
+== Update the website metadata version
+
+- Update the metadata version in https://github.com/forge/website-data/blob/master/metadata.yaml
 
 == Writing a release announcement blog post:
 
