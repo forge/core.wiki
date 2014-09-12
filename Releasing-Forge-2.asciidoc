@@ -14,7 +14,7 @@ The order is important and should be followed:
     forge/furnace-cdi
     forge/core
 
-== The following script can be run to release automatically (modify with your cloned project paths)
+== The following script can be run to release automatically (you must have ssh keys registered with your github account)
 
 [source,bash]
 ----
