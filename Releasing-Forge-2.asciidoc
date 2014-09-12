@@ -19,27 +19,37 @@ The order is important and should be followed:
 [source,bash]
 ----
 #!/bin/sh
-: ${1:?"Must specify release version. Ex: 2.0.1.Final"}
-: ${2:?"Must specify next development version. Ex: 2.0.2-SNAPSHOT"}
+ : ${1:?"Must specify release version. Ex: 2.0.1.Final"}
+ : ${2:?"Must specify next development version. Ex: 2.0.2-SNAPSHOT"}
 
 if [ -f "$HOME/.profile" ] 
-then
-. $HOME/.profile
-fi
+then    
+   . $HOME/.profile
+fi      
 
 function release_forge {
-    REL=$1
-    DEV=$2
-    echo Releasing \""${PWD##*/}" $1 \(Next dev version is $2\)\"
-    git fetch origin && git reset --hard origin/master && git clean -f -d
-    mvn release:prepare release:perform -DdevelopmentVersion=$DEV -DreleaseVersion=$REL -Dtag=$REL -Darguments=-DskipTests -Dversion.furnace=$REL
-}
+        REL=$1  
+        DEV=$2  
+        REPO=$3 
+        REPODIR=$4
+        git clone $REPO $REPODIR
+        cd $REPODIR 
+        echo Releasing \"$REPO\" - $1 \(Next dev version is $2\)
+        git fetch origin
+        git reset --hard origin/master
+        git clean -f -d
+        mvn release:prepare release:perform -DdevelopmentVersion=$DEV -DreleaseVersion=$REL -Dtag=$REL -Darguments=-DskipTests -Dversion.furnace=$REL
+        cd ..   
+}       
 
-cd ~/projects/jboss-forge/furnace-parent && release_forge $1 $2; 
-cd ~/projects/jboss-forge/furnace-container-cdi && release_forge $1 $2; 
-cd ~/projects/jboss-forge/furnace-container-simple && release_forge $1 $2; 
-cd ~/projects/jboss-forge/core && release_forge$1 $2; 
+WORK_DIR=`mktemp -d 2>/dev/null || mktemp -d -t 'mytmpdir'`
+cd $WORK_DIR
+release_forge $1 $2 git@github.com:forge/furnace.git furnace 
+release_forge $1 $2 git@github.com:forge/furnace-simple.git furnace-simple
+release_forge $1 $2 git@github.com:forge/furnace-cdi.git furnace-cdi
+release_forge $1 $2 git@github.com:forge/forge.git forge
 open https://repository.jboss.org/nexus/index.html
+rm -rf $WORK_DIR
 ----
 == Maven steps
 
