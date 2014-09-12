@@ -52,7 +52,7 @@ For each project, run:
 == Update the website metadata version
 
 - Update the metadata version in https://github.com/forge/website-data/blob/master/metadata.yaml
-- Add a new the news entry in https://github.com/forge/website-data/blob/master/docs-news.yaml
+- Add a new entry in https://github.com/forge/website-data/blob/master/docs-news.yaml
 
 == Writing a release announcement blog post:
 
