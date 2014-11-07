@@ -72,7 +72,6 @@ For each project, run:
 == Writing a release announcement blog post:
 
 - Create a new entry in https://github.com/forge/docs/tree/master/news
-- Create a new entry in https://github.com/forge/docs/tree/master/news
 
 === Listing the contributors
 
