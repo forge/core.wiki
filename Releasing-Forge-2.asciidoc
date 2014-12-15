@@ -75,14 +75,13 @@ Also available here: https://github.com/forge/core/graphs/contributors
 == Post-release procedures
 
 == Update the website metadata version
-
 - Update the metadata version in https://github.com/forge/website-data/blob/master/metadata.yaml
-- Add a new entry in https://github.com/forge/website-data/blob/master/docs-news.yaml
 
 == Writing a release announcement blog post:
-
+- Add a new entry in https://github.com/forge/website-data/blob/master/docs-news.yaml
 - Create a new entry in https://github.com/forge/docs/tree/master/news
 
+== Update subproducts
 - Update JBoss Tools plugin: https://github.com/jbosstools/jbosstools-forge
 - Update and release Intellij IDEA plugin: https://github.com/forge/intellij-idea-plugin/
 - Update Homebrew: https://github.com/Homebrew/homebrew/blob/master/Library/Formula/jboss-forge.rb
