@@ -84,6 +84,6 @@ Also available here: https://github.com/forge/core/graphs/contributors
 === After release is done
 
 - Update JBoss Tools plugin: https://github.com/jbosstools/jbosstools-forge
-- Update and release Intellij IDEA plugin:https://github.com/forge/intellij-idea-plugin/
+- Update and release Intellij IDEA plugin: https://github.com/forge/intellij-idea-plugin/
 - Update Homebrew: https://github.com/Homebrew/homebrew/blob/master/Library/Formula/jboss-forge.rb
 - Update FORGE_VERSION in Docker: https://github.com/jboss-dockerfiles/forge/blob/master/Dockerfile
