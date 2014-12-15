@@ -81,7 +81,7 @@ Where LAST_TAG is the tag before the released tag:
 
 Also available here: https://github.com/forge/core/graphs/contributors
 
-=== After release is done
+== After release is done
 
 - Update JBoss Tools plugin: https://github.com/jbosstools/jbosstools-forge
 - Update and release Intellij IDEA plugin: https://github.com/forge/intellij-idea-plugin/
