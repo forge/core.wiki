@@ -64,15 +64,6 @@ For each project, run:
 
     mvn release:perform -Darguments=-DskipTests
 
-== Update the website metadata version
-
-- Update the metadata version in https://github.com/forge/website-data/blob/master/metadata.yaml
-- Add a new entry in https://github.com/forge/website-data/blob/master/docs-news.yaml
-
-== Writing a release announcement blog post:
-
-- Create a new entry in https://github.com/forge/docs/tree/master/news
-
 === Listing the contributors
 
 Where LAST_TAG is the tag before the released tag: 
@@ -81,7 +72,16 @@ Where LAST_TAG is the tag before the released tag:
 
 Also available here: https://github.com/forge/core/graphs/contributors
 
-== After release is done
+== Post-release procedures
+
+== Update the website metadata version
+
+- Update the metadata version in https://github.com/forge/website-data/blob/master/metadata.yaml
+- Add a new entry in https://github.com/forge/website-data/blob/master/docs-news.yaml
+
+== Writing a release announcement blog post:
+
+- Create a new entry in https://github.com/forge/docs/tree/master/news
 
 - Update JBoss Tools plugin: https://github.com/jbosstools/jbosstools-forge
 - Update and release Intellij IDEA plugin: https://github.com/forge/intellij-idea-plugin/
