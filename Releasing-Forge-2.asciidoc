@@ -7,11 +7,6 @@ Assume that:
 
 == Projects to be released
 
-The order is important and should be followed:
-
-    forge/furnace
-    forge/furnace-simple
-    forge/furnace-cdi
     forge/core
 
 == The following script can be run to release automatically
@@ -41,16 +36,12 @@ function release_forge {
                 -DreleaseVersion=$REL \
                 -Dtag=$REL \
                 -Darguments=-DskipTests \
-                -Dversion.furnace=$REL
         cd ..
 }
 
 WORK_DIR=`mktemp -d 2>/dev/null || mktemp -d -t 'mytmpdir'`
 echo "Working in temp directory $WORK_DIR"
 cd $WORK_DIR
-release_forge $1 $2 git@github.com:forge/furnace.git furnace
-release_forge $1 $2 git@github.com:forge/furnace-simple.git furnace-simple
-release_forge $1 $2 git@github.com:forge/furnace-cdi.git furnace-cdi
 release_forge $1 $2 git@github.com:forge/core.git forge
 open https://repository.jboss.org/nexus/index.html
 echo "Cleaning up temp directory $WORK_DIR"
@@ -60,8 +51,7 @@ rm -rf $WORK_DIR
 
 For each project, run:
 
-    mvn clean release:prepare -DdevelopmentVersion=DEV -Dtag=REL -DreleaseVersion=REL -Dversion.furnace=REL
-
+    mvn clean release:prepare -DdevelopmentVersion=DEV -Dtag=REL -DreleaseVersion=REL
     mvn release:perform -Darguments=-DskipTests
 
 === Listing the contributors
