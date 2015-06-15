@@ -68,7 +68,7 @@ Also available here: https://github.com/forge/core/graphs/contributors
 - Update the metadata version in https://github.com/forge/website-data/blob/master/metadata.yaml
 
 == Writing a release announcement blog post:
-- Add a new entry in https://github.com/forge/website-data/blob/master/docs-news.yaml
+- Add a new entry in https://github.com/forge/website-data/blob/master/news.yaml
 - Create a new entry in https://github.com/forge/docs/tree/master/news
 
 == Update subproducts
