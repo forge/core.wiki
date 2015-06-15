@@ -72,9 +72,9 @@ Also available here: https://github.com/forge/core/graphs/contributors
 - Create a new entry in https://github.com/forge/docs/tree/master/news
 
 == Update subproducts
-- Update JBoss Tools plugin: https://github.com/jbosstools/jbosstools-forge
-- Update and release Intellij IDEA plugin: https://github.com/forge/intellij-idea-plugin/
-- Update and release Netbeans plugin: https://github.com/forge/netbeans-plugin
-- Update Homebrew: https://github.com/Homebrew/homebrew/blob/master/Library/Formula/jboss-forge.rb
-- Update FORGE_VERSION in Docker: https://github.com/jboss-dockerfiles/forge/blob/master/Dockerfile
--- Tag the repo when you want to release new version and ping mgoldmann on IRC (#jboss-docker on Freenode) so he can kick a new build.
+* Update JBoss Tools plugin: https://github.com/jbosstools/jbosstools-forge
+* Update and release Intellij IDEA plugin: https://github.com/forge/intellij-idea-plugin/
+* Update and release Netbeans plugin: https://github.com/forge/netbeans-plugin
+* Update Homebrew: https://github.com/Homebrew/homebrew/blob/master/Library/Formula/jboss-forge.rb
+* Update FORGE_VERSION in Docker: https://github.com/jboss-dockerfiles/forge/blob/master/Dockerfile
+** Tag the repo when you want to release new version and ping mgoldmann on IRC (#jboss-docker on Freenode) so he can kick a new build.
