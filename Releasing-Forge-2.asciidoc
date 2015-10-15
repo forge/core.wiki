@@ -47,5 +47,3 @@ Also available here: https://github.com/forge/core/graphs/contributors
 * Update FORGE_VERSION in Docker: https://github.com/jboss-dockerfiles/forge/blob/master/Dockerfile
 ** Tag the repo when you want to release new version and ping mgoldmann on IRC (#jboss-docker on Freenode) so he can kick a new build.
 ** https://hub.docker.com/r/jboss/forge/
-* Update GVM
-** Run `./forge_gvm.sh release <REL>`
